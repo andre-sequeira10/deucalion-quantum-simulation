@@ -8,3 +8,5 @@ experiments/**/pilot/
 experiments/**/learning-validation/
 experiments/**/smoke-results/
 experiments/**/production-results/
+experiments/gradient-capacity/*-results/
+experiments/gradient-capacity/metadata/

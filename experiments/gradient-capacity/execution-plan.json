@@ -1,0 +1,28 @@
+{
+  "declared_utc": "2026-11-02T18:54:50.880143+00:00",
+  "max_concurrent_nodes": 2,
+  "stages": [
+    {
+      "method": "backprop",
+      "start": 21,
+      "stop": 32,
+      "job_hours": 1
+    },
+    {
+      "method": "adjoint",
+      "start": 21,
+      "stop": 32,
+      "job_hours": 4
+    },
+    {
+      "method": "parameter-shift",
+      "start": 21,
+      "stop": 28,
+      "job_hours": 48,
+      "dependency": "afterany backprop job to limitconcurrency2"
+    }
+  ],
+  "parameter_shift_continuation": "Only if every21..28casecompleted; assess measured n28time and joblimit48h before next29+stage. Never rerun completed orpartialcases. If anymemoryfailurestopbranch. If cannotbudgetfullgradientunder48h reportconstraint ratherthanclaimOOM.",
+  "planning": "FirstPSstage projected30.483nodeh,50percentmargin45.725h+setup8min fits48h; predictedfirstmemoryfailures25BP/29Adj/29PS are not results. Intercepts can shift thresholds.",
+  "driver_revision": "Originalsmokedriver preserved smoke-source. Productiondriver adds verified-prefix resumablequbitranges, refuses anypartialattempt, ignoresotherjobs cgroupOOMcounters, distinguishespremeasurementsetupmemoryfailure. Workerandscientificprotocolbyteunchanged."
+}

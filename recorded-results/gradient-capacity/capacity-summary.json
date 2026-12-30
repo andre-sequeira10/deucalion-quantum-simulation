@@ -1,0 +1,262 @@
+{
+  "brackets": {
+    "backprop": {
+      "largest_successful_qubits": 23,
+      "successful_qubit_counts": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "first_non_success": {
+        "qubits": 24,
+        "classification": "slurm_out_of_memory",
+        "confirmed_memory_failure": true,
+        "job_id": "2178865",
+        "step_id": "3",
+        "process_evidence": "backprop-results/n24-backprop.process.json"
+      },
+      "bracket_complete": true
+    },
+    "adjoint": {
+      "largest_successful_qubits": 28,
+      "successful_qubit_counts": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "first_non_success": {
+        "qubits": 29,
+        "classification": "slurm_out_of_memory",
+        "confirmed_memory_failure": true,
+        "job_id": "2178866",
+        "step_id": "8",
+        "process_evidence": "adjoint-results/n29-adjoint.process.json"
+      },
+      "bracket_complete": true
+    },
+    "parameter-shift": {
+      "largest_successful_qubits": 24,
+      "successful_qubit_counts": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "first_non_success": {
+        "qubits": 25,
+        "classification": "cancelled_at_user_request",
+        "confirmed_memory_failure": false,
+        "step_id": "2178867.4",
+        "partial_step_seconds": 8039,
+        "evidence": "parameter-shift-accounting-and-terminal.txt",
+        "note": "Partial value/gradient execution excluded from timing fits and completed-success counts."
+      },
+      "bracket_complete": false
+    }
+  },
+  "all_three_memory_brackets_complete": false,
+  "user_requested_stop": {
+    "qubits": 25,
+    "classification": "cancelled_at_user_request",
+    "confirmed_memory_failure": false,
+    "step_id": "2178867.4",
+    "partial_step_seconds": 8039,
+    "evidence": "parameter-shift-accounting-and-terminal.txt",
+    "note": "Partial value/gradient execution excluded from timing fits and completed-success counts."
+  },
+  "validated_successes": 18,
+  "max_cross_method_gradient_error": 4.440892098500626e-16,
+  "measurements": [
+    {
+      "method": "backprop",
+      "qubits": 20,
+      "seconds": 8.331146970856935,
+      "total_peak_MiB": 2268.875,
+      "added_MiB": 1597.3125,
+      "baseline_MiB": 671.5625,
+      "executions": 1,
+      "job_id": "2178832"
+    },
+    {
+      "method": "backprop",
+      "qubits": 21,
+      "seconds": 15.397619898896664,
+      "total_peak_MiB": 4055.0625,
+      "added_MiB": 3383.5,
+      "baseline_MiB": 671.5625,
+      "executions": 1,
+      "job_id": "2178865"
+    },
+    {
+      "method": "backprop",
+      "qubits": 22,
+      "seconds": 30.005991065874696,
+      "total_peak_MiB": 7208.0625,
+      "added_MiB": 6536.625,
+      "baseline_MiB": 671.4375,
+      "executions": 1,
+      "job_id": "2178865"
+    },
+    {
+      "method": "backprop",
+      "qubits": 23,
+      "seconds": 66.27920888131484,
+      "total_peak_MiB": 16099.6875,
+      "added_MiB": 15428.125,
+      "baseline_MiB": 671.5625,
+      "executions": 1,
+      "job_id": "2178865"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 20,
+      "seconds": 8.139654678758234,
+      "total_peak_MiB": 774.3125,
+      "added_MiB": 103.8125,
+      "baseline_MiB": 670.5,
+      "executions": 1,
+      "job_id": "2178832"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 21,
+      "seconds": 22.59534372529015,
+      "total_peak_MiB": 879.375,
+      "added_MiB": 208.9375,
+      "baseline_MiB": 670.4375,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 22,
+      "seconds": 44.7580934218131,
+      "total_peak_MiB": 1056.4375,
+      "added_MiB": 385.875,
+      "baseline_MiB": 670.5625,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 23,
+      "seconds": 87.87315583275631,
+      "total_peak_MiB": 1440.3125,
+      "added_MiB": 769.75,
+      "baseline_MiB": 670.5625,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 24,
+      "seconds": 175.4322933256626,
+      "total_peak_MiB": 2208.0625,
+      "added_MiB": 1537.5,
+      "baseline_MiB": 670.5625,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 25,
+      "seconds": 267.2701610480435,
+      "total_peak_MiB": 3743.5625,
+      "added_MiB": 3073.0,
+      "baseline_MiB": 670.5625,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 26,
+      "seconds": 634.1179320877418,
+      "total_peak_MiB": 6758.5,
+      "added_MiB": 6087.875,
+      "baseline_MiB": 670.625,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 27,
+      "seconds": 1232.898451615125,
+      "total_peak_MiB": 12960.6875,
+      "added_MiB": 12290.125,
+      "baseline_MiB": 670.5625,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "adjoint",
+      "qubits": 28,
+      "seconds": 2480.656363531947,
+      "total_peak_MiB": 25248.5,
+      "added_MiB": 24578.0,
+      "baseline_MiB": 670.5,
+      "executions": 1,
+      "job_id": "2178866"
+    },
+    {
+      "method": "parameter-shift",
+      "qubits": 20,
+      "seconds": 215.1751686958596,
+      "total_peak_MiB": 736.5625,
+      "added_MiB": 64.6875,
+      "baseline_MiB": 671.875,
+      "executions": 127,
+      "job_id": "2178832"
+    },
+    {
+      "method": "parameter-shift",
+      "qubits": 21,
+      "seconds": 571.6131686549634,
+      "total_peak_MiB": 793.5625,
+      "added_MiB": 121.375,
+      "baseline_MiB": 672.1875,
+      "executions": 133,
+      "job_id": "2178867"
+    },
+    {
+      "method": "parameter-shift",
+      "qubits": 22,
+      "seconds": 1226.9835456516594,
+      "total_peak_MiB": 875.6875,
+      "added_MiB": 203.5625,
+      "baseline_MiB": 672.125,
+      "executions": 139,
+      "job_id": "2178867"
+    },
+    {
+      "method": "parameter-shift",
+      "qubits": 23,
+      "seconds": 2536.4561341279186,
+      "total_peak_MiB": 1067.6875,
+      "added_MiB": 395.6875,
+      "baseline_MiB": 672.0,
+      "executions": 145,
+      "job_id": "2178867"
+    },
+    {
+      "method": "parameter-shift",
+      "qubits": 24,
+      "seconds": 5257.318768959027,
+      "total_peak_MiB": 1450.75,
+      "added_MiB": 778.625,
+      "baseline_MiB": 672.125,
+      "executions": 151,
+      "job_id": "2178867"
+    }
+  ],
+  "source_sha256": "287fa40c578040bcf0a209d07850b4e16210667b1e15c65f0041aa4fcb750a29",
+  "protocol_sha256": "c9897ff2c5e561d0334d032587dc34f78741beabaf3dd9dec978b80c102a3a0d",
+  "note": "One full-gradient measurement per qubit and method. No universal capacity claim. Confirm Slurm job/step accounting and actual cgroup limits for every failure before final delivery; timeouts remain inconclusive."
+}

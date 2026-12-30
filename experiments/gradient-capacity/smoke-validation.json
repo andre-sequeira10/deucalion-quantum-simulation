@@ -1,0 +1,220 @@
+{
+  "checks_passed": true,
+  "resource_gate_passed": true,
+  "resource_gate_note": "Approved bounded stages using actual pilot measurements: backprop21..32 one-hourcap, adjoint21..32 four-hourcap, parameter-shift21..28 forty-eight-hourcap. PS21..28 prediction30.483nodeh;50percentmargin45.725h plus8minutes setup fits48h. SubsequentPS29+ requires validated prefix and fresh measured timing assessment under48h/job. At most2nodes; PSdependsafteranybackprop. A timeout is inconclusive, not memoryfailure.",
+  "source_sha256": "287fa40c578040bcf0a209d07850b4e16210667b1e15c65f0041aa4fcb750a29",
+  "protocol_sha256": "c9897ff2c5e561d0334d032587dc34f78741beabaf3dd9dec978b80c102a3a0d",
+  "validated_cases": 9,
+  "max_gradient_error": 3.3306690738754696e-16,
+  "actual_cgroup_limit_bytes": 29884416000,
+  "actual_cgroup_limit_GiB": 27.83203125,
+  "independent_numpy_6q_error": 3.0531133177191805e-16,
+  "plans": {
+    "backprop": {
+      "n20_seconds": 8.331146970856935,
+      "n20_peak_MiB": 2268.875,
+      "projected_first_exceeds_actual_cgroup_limit": 25,
+      "projected_successful_case_node_hours": 0.06942622475714112,
+      "projections": [
+        {
+          "qubits": 21,
+          "peak_GiB": 3.77557373046875,
+          "seconds": 16.66229394171387
+        },
+        {
+          "qubits": 22,
+          "peak_GiB": 6.89532470703125,
+          "seconds": 33.32458788342774
+        },
+        {
+          "qubits": 23,
+          "peak_GiB": 13.13482666015625,
+          "seconds": 66.64917576685548
+        },
+        {
+          "qubits": 24,
+          "peak_GiB": 25.61383056640625,
+          "seconds": 133.29835153371096
+        },
+        {
+          "qubits": 25,
+          "peak_GiB": 50.57183837890625,
+          "seconds": 266.5967030674219
+        },
+        {
+          "qubits": 26,
+          "peak_GiB": 100.48785400390625,
+          "seconds": 533.1934061348438
+        },
+        {
+          "qubits": 27,
+          "peak_GiB": 200.31988525390625,
+          "seconds": 1066.3868122696877
+        },
+        {
+          "qubits": 28,
+          "peak_GiB": 399.98394775390625,
+          "seconds": 2132.7736245393753
+        },
+        {
+          "qubits": 29,
+          "peak_GiB": 799.3120727539062,
+          "seconds": 4265.547249078751
+        },
+        {
+          "qubits": 30,
+          "peak_GiB": 1597.9683227539062,
+          "seconds": 8531.094498157501
+        },
+        {
+          "qubits": 31,
+          "peak_GiB": 3195.2808227539062,
+          "seconds": 17062.188996315002
+        },
+        {
+          "qubits": 32,
+          "peak_GiB": 6389.905822753906,
+          "seconds": 34124.377992630005
+        }
+      ]
+    },
+    "adjoint": {
+      "n20_seconds": 8.139654678758234,
+      "n20_peak_MiB": 774.3125,
+      "projected_first_exceeds_actual_cgroup_limit": 29,
+      "projected_successful_case_node_hours": 1.1531177461574165,
+      "projections": [
+        {
+          "qubits": 21,
+          "peak_GiB": 0.8575439453125,
+          "seconds": 16.279309357516468
+        },
+        {
+          "qubits": 22,
+          "peak_GiB": 1.060302734375,
+          "seconds": 32.558618715032935
+        },
+        {
+          "qubits": 23,
+          "peak_GiB": 1.4658203125,
+          "seconds": 65.11723743006587
+        },
+        {
+          "qubits": 24,
+          "peak_GiB": 2.27685546875,
+          "seconds": 130.23447486013174
+        },
+        {
+          "qubits": 25,
+          "peak_GiB": 3.89892578125,
+          "seconds": 260.4689497202635
+        },
+        {
+          "qubits": 26,
+          "peak_GiB": 7.14306640625,
+          "seconds": 520.937899440527
+        },
+        {
+          "qubits": 27,
+          "peak_GiB": 13.63134765625,
+          "seconds": 1041.875798881054
+        },
+        {
+          "qubits": 28,
+          "peak_GiB": 26.60791015625,
+          "seconds": 2083.751597762108
+        },
+        {
+          "qubits": 29,
+          "peak_GiB": 52.56103515625,
+          "seconds": 4167.503195524216
+        },
+        {
+          "qubits": 30,
+          "peak_GiB": 104.46728515625,
+          "seconds": 8335.006391048431
+        },
+        {
+          "qubits": 31,
+          "peak_GiB": 208.27978515625,
+          "seconds": 16670.012782096863
+        },
+        {
+          "qubits": 32,
+          "peak_GiB": 415.90478515625,
+          "seconds": 33340.025564193726
+        }
+      ]
+    },
+    "parameter-shift": {
+      "n20_seconds": 215.1751686958596,
+      "n20_peak_MiB": 736.5625,
+      "projected_first_exceeds_actual_cgroup_limit": 29,
+      "projected_successful_case_node_hours": 30.48314889858011,
+      "projections": [
+        {
+          "qubits": 21,
+          "peak_GiB": 0.782470703125,
+          "seconds": 430.3503373917192
+        },
+        {
+          "qubits": 22,
+          "peak_GiB": 0.9088134765625,
+          "seconds": 860.7006747834384
+        },
+        {
+          "qubits": 23,
+          "peak_GiB": 1.1614990234375,
+          "seconds": 1721.401349566877
+        },
+        {
+          "qubits": 24,
+          "peak_GiB": 1.6668701171875,
+          "seconds": 3442.802699133754
+        },
+        {
+          "qubits": 25,
+          "peak_GiB": 2.6776123046875,
+          "seconds": 6885.605398267508
+        },
+        {
+          "qubits": 26,
+          "peak_GiB": 4.6990966796875,
+          "seconds": 13771.210796535015
+        },
+        {
+          "qubits": 27,
+          "peak_GiB": 8.7420654296875,
+          "seconds": 27542.42159307003
+        },
+        {
+          "qubits": 28,
+          "peak_GiB": 16.8280029296875,
+          "seconds": 55084.84318614006
+        },
+        {
+          "qubits": 29,
+          "peak_GiB": 32.9998779296875,
+          "seconds": 110169.68637228012
+        },
+        {
+          "qubits": 30,
+          "peak_GiB": 65.3436279296875,
+          "seconds": 220339.37274456024
+        },
+        {
+          "qubits": 31,
+          "peak_GiB": 130.0311279296875,
+          "seconds": 440678.7454891205
+        },
+        {
+          "qubits": 32,
+          "peak_GiB": 259.4061279296875,
+          "seconds": 881357.490978241
+        }
+      ]
+    }
+  },
+  "planning_caveat": "Doubling in qubits projected from n20; native buffers, pruning and runtime may differ. These are not measured capacity thresholds. No runtime estimate for failed allocation is treated as a full successful gradient.",
+  "remote_evidence_hashes_verified": 101
+}

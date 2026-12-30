@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "declared_date": "2026-11-02",
+  "purpose": "Largest successful full value-plus-gradient and first confirmed memory failure on one Deucalion ARM node for each differentiation method; no training",
+  "parent_study": "gradient-memory-benchmark job2177536; new circuit depth, separate study, originals unchanged",
+  "backend": "PennyLane default.qubit, Torch interface, CPU, complex128 state, float64 angles; native kernels differ by method",
+  "methods": [
+    "backprop",
+    "adjoint",
+    "parameter-shift"
+  ],
+  "groups": 32,
+  "gates": 160,
+  "parameters": 96,
+  "seed": 20261102,
+  "circuit": "Same five-gate RY(a),RX(b),CNOT(a,b),RY(b),CNOT(b,a) group as parent; a=i%n,b=(i+1)%n, i=0..31; |0> initial state; local Z0 expectation. Fixed160gates96parameters for every tested n. All wires explicitly verified active through32qubits.",
+  "reason_for_depth_change": "Parent100gate20group circuit stops covering all wires above21qubits. 32groups gives fixed depth with full coverage through32qubits; capacity thresholds are specific to this new circuit.",
+  "qubits": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "repetitions": 1,
+  "smoke_qubits": [
+    6,
+    16,
+    20
+  ],
+  "execution": "Fresh process and separate Slurm job step for every case, one active pinned compute core, all numerical pools1, sequential parameter shifts without broadcasting or multiprocessing; one exclusively allocated48core A64FXnode per job; at most2concurrent jobs",
+  "memory_allocation": "--mem=0 requests all schedulable node memory. Scheduler reports30000MiB/node. Record physical MemTotal, actual memory cgroup limits, memory events and Slurm MaxRSS/OOM state. No artificial RSS stop guard or explicit address-space limit.",
+  "measurement": "Reset processVmHWM after methodmatched2qubitwarmup and initialization; report measured absolute VmHWM and baselineincrement, externalRSSsamples every100ms, /proc/meminfo and cgroup evidence. Full forward+gradient timing includes one phase-status write after forward; setup excluded. Smallnsmoke not compared as timing replicates of parent.",
+  "progression": "Smoke establishes20qubit success for all methods; production then increases21..32 by1 separately, stopping each branch at first non-success. Only completed finite full gradients count as success; memory exceptions, SlurmOOM or recordedcgroupOOM confirm memory failure. Timeout, genericSIGKILL, validation failure or unrelatederror is inconclusive and stops for investigation. No blind retries.",
+  "bounds": {
+    "smoke_job_minutes": 30,
+    "maximum_job_hours": 48,
+    "maximum_concurrent_nodes": 2,
+    "maximum_qubits": 32,
+    "production_requires_smoke_validation_and_resource_estimate": true
+  },
+  "validation": {
+    "cross_method_gradient_abs_tolerance": 1e-09,
+    "cross_method_output_abs_tolerance": 1e-10,
+    "independent_numpy_6q_parameter_shift_oracle": true,
+    "finite_nonzero_full_gradient": true,
+    "all_declared_wires_active": true,
+    "source_config_software_affinity_and_pool_checks": true
+  },
+  "interpretation": "Report largest measured success and first observed failure, not universal backend or mathematical limit; requested qubits, actual allocatedstatewidth, circuit depth, observable, precision, backend versions and actual node memory bound accompany thresholds. Timeouts are never reported as OOM. Fitextrapolations are planning only. No report or GitHub edits until results validated and requested."
+}

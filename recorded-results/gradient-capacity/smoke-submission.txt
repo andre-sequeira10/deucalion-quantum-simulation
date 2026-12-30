@@ -1,0 +1,3 @@
+sbatch --parsable --job-name=gradient-capacity-smoke --export=ALL,PHASE=smoke capacity.slurm
+2178832
+All7source manifest entries verified remotely before submission.

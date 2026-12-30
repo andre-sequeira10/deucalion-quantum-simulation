@@ -110,5 +110,89 @@
   "recorded-results/gradient-memory/analysis-notes.txt": {
     "source": "distributed-qrl-case-study/data/gradient-memory/analysis-notes.txt",
     "sha256": "b3dc7d408b7ec8e0c9ae8e7df665ad24ac998243d1016f6d6b4730023f8da92b"
+  },
+  "experiments/gradient-capacity/measure.py": {
+    "source": "gradient-capacity-benchmark/measure.py",
+    "sha256": "287fa40c578040bcf0a209d07850b4e16210667b1e15c65f0041aa4fcb750a29"
+  },
+  "experiments/gradient-capacity/run.py": {
+    "source": "gradient-capacity-benchmark/run.py",
+    "sha256": "2b1b78650e219844681b64790d964085bce58fb7413174d3973c2d2246f73d20"
+  },
+  "experiments/gradient-capacity/capacity.slurm": {
+    "source": "gradient-capacity-benchmark/capacity.slurm",
+    "sha256": "38773391b6d78d0330b3e410c820bf43dba5b73b1765f632181ef0206ec36c7f"
+  },
+  "experiments/gradient-capacity/protocol.json": {
+    "source": "gradient-capacity-benchmark/protocol.json",
+    "sha256": "c9897ff2c5e561d0334d032587dc34f78741beabaf3dd9dec978b80c102a3a0d"
+  },
+  "experiments/gradient-capacity/execution-plan.json": {
+    "source": "gradient-capacity-benchmark/execution-plan.json",
+    "sha256": "d458638151f79ffce88ddba64e6777409b0fadd523467509dc7258907e765376"
+  },
+  "experiments/gradient-capacity/SHA256SUMS": {
+    "source": "gradient-capacity-benchmark/SHA256SUMS",
+    "sha256": "3bd5024f5ddcec24b01b853e33b7fe82073fdf06920aea210762ff3a0f0667fa"
+  },
+  "experiments/gradient-capacity/threadpoolctl.py": {
+    "source": "gradient-capacity-benchmark/threadpoolctl.py",
+    "sha256": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+  },
+  "experiments/gradient-capacity/threadpoolctl-LICENSE": {
+    "source": "gradient-capacity-benchmark/threadpoolctl-LICENSE",
+    "sha256": "81ac619075248b06e53660b652d10e485f4675f5d0ae0f97ea22370da1f7e23b"
+  },
+  "experiments/gradient-capacity/dependency.json": {
+    "source": "gradient-capacity-benchmark/dependency.json",
+    "sha256": "a35f43ebbe1c0ad67e56e24640b4766d86f8d1221464e5a4cfc1318394720cdd"
+  },
+  "experiments/gradient-capacity/smoke-validation.json": {
+    "source": "gradient-capacity-benchmark/smoke-validation.json",
+    "sha256": "2bf5f7afe52e4410b3fc247c54d405c413003edeb8372b99da7b8072ce17910f"
+  },
+  "experiments/gradient-capacity/validate_smoke.py": {
+    "source": "gradient-capacity-benchmark/validate_smoke.py",
+    "sha256": "8f237cbcad922ca741f2dbb0da7d41abb99a8b9f12f7c444f01f52870b54272a"
+  },
+  "experiments/gradient-capacity/independent_oracle.py": {
+    "source": "gradient-capacity-benchmark/independent_oracle.py",
+    "sha256": "0a80dd9afef99398f5eacf9f5d2509bd14d5462ee8ad9ea770d6e4f7f7309d5d"
+  },
+  "experiments/gradient-capacity/smoke-source/run.py": {
+    "source": "gradient-capacity-benchmark/smoke-source/run.py",
+    "sha256": "fa8454d535e63163b6ab65d966eed71c3c16a8ba722b2a0e20f3cf7203dd20db"
+  },
+  "experiments/gradient-capacity/smoke-source/capacity.slurm": {
+    "source": "gradient-capacity-benchmark/smoke-source/capacity.slurm",
+    "sha256": "9e839bb6497f2caaf731eeae4f3c91cb6ebf20b3573e87904bebff8fad1f893f"
+  },
+  "experiments/gradient-capacity/smoke-source/SHA256SUMS": {
+    "source": "gradient-capacity-benchmark/smoke-source/SHA256SUMS",
+    "sha256": "91940be766147395065c6c78d8fd10559b29942ac38754a1fef5ba0ced4687de"
+  },
+  "recorded-results/gradient-capacity/capacity-measurements.csv": {
+    "source": "gradient-capacity-benchmark/analysis/capacity-measurements.csv",
+    "sha256": "55d21cebfbf76638eab5c790cb26234dcf82d36f381474e19238242d9c3305f1"
+  },
+  "recorded-results/gradient-capacity/capacity-summary.json": {
+    "source": "gradient-capacity-benchmark/analysis/capacity-summary.json",
+    "sha256": "007e1b387346e45f609caefb228c0c9be12430138dd3ae80f894b11a44d84f5c"
+  },
+  "recorded-results/gradient-capacity/time-extrapolation.csv": {
+    "source": "gradient-capacity-benchmark/analysis/time-extrapolation.csv",
+    "sha256": "cba29bc665256ba2c8998cd76f2965d62a3b019aa279507a8560b2c8cb1cc422"
+  },
+  "recorded-results/gradient-capacity/time-extrapolation.json": {
+    "source": "gradient-capacity-benchmark/analysis/time-extrapolation.json",
+    "sha256": "221f308d2a729e85f1b8397c0c59edc87cfffaf4d410b6040b46a76327b0b90c"
+  },
+  "recorded-results/gradient-capacity/smoke-submission.txt": {
+    "source": "gradient-capacity-benchmark/smoke-submission.txt",
+    "sha256": "f9289f33f423b41e3abb1971b8ff8e9408d0096509a05248654806dcc9714e55"
+  },
+  "recorded-results/gradient-capacity/production-submissions.txt": {
+    "source": "gradient-capacity-benchmark/production-submissions.txt",
+    "sha256": "8a12e3482f93a825085aac26c6ab29a80d3a43ebba2d267ff986ff2eac34cfeb"
   }
 }

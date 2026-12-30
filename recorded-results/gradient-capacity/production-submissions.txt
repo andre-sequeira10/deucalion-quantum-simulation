@@ -1,0 +1,7 @@
+Remote sources validated by SHA256SUMS before submission; atomicproduction-submission.lock created to prevent duplicate submission.
+sbatch --parsable --job-name=gradient-capacity-bp --time=01:00:00 --export=ALL,PHASE=backprop,START_QUBIT=21,STOP_QUBIT=32 capacity.slurm
+2178865
+sbatch --parsable --job-name=gradient-capacity-adj --time=04:00:00 --export=ALL,PHASE=adjoint,START_QUBIT=21,STOP_QUBIT=32 capacity.slurm
+2178866
+sbatch --parsable --job-name=gradient-capacity-ps --time=48:00:00 --dependency=afterany:2178865 --export=ALL,PHASE=parameter-shift,START_QUBIT=21,STOP_QUBIT=28 capacity.slurm
+2178867

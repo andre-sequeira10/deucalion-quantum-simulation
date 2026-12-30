@@ -1,0 +1,155 @@
+{
+  "model": "T(n) = T(24) * 2**(n-24) * E(n)/151",
+  "anchor_qubits": 24,
+  "anchor_seconds": 5257.318768959027,
+  "anchor_executions": 151,
+  "circuit_count_model": "Backward structural causal cone; E=1+2*causal_parameters. Verified against all7recorded qubit counts6/16/20/21/22/23/24. Future counts unmeasured.",
+  "circuit_counts_verified": [
+    {
+      "qubits": 6,
+      "executions": 187
+    },
+    {
+      "qubits": 16,
+      "executions": 193
+    },
+    {
+      "qubits": 20,
+      "executions": 127
+    },
+    {
+      "qubits": 21,
+      "executions": 133
+    },
+    {
+      "qubits": 22,
+      "executions": 139
+    },
+    {
+      "qubits": 23,
+      "executions": 145
+    },
+    {
+      "qubits": 24,
+      "executions": 151
+    }
+  ],
+  "completed_data_check": [
+    {
+      "qubits": 21,
+      "actual_seconds": 571.6131686549634,
+      "executions": 133,
+      "model_seconds": 578.8273147943299,
+      "relative_model_error": 0.01262067869489747
+    },
+    {
+      "qubits": 22,
+      "actual_seconds": 1226.9835456516594,
+      "executions": 139,
+      "model_seconds": 1209.879650472359,
+      "relative_model_error": -0.013939791808875834
+    },
+    {
+      "qubits": 23,
+      "actual_seconds": 2536.4561341279186,
+      "executions": 145,
+      "model_seconds": 2524.209342712116,
+      "relative_model_error": -0.0048283079888600255
+    },
+    {
+      "qubits": 24,
+      "actual_seconds": 5257.318768959027,
+      "executions": 151,
+      "model_seconds": 5257.318768959027,
+      "relative_model_error": 0.0
+    }
+  ],
+  "projections": [
+    {
+      "qubits": 25,
+      "expected_circuit_executions": 157,
+      "estimated_seconds": 10932.437704987646,
+      "estimated_hours": 3.036788251385457,
+      "estimated_days": 0.1265328438077274,
+      "anchor_sensitivity_low_hours": 2.9989395982900335,
+      "anchor_sensitivity_high_hours": 3.0797188915637177,
+      "simple_doubling_only_hours": 2.9207326494216814,
+      "status": "extrapolated; conditional on memory feasibility"
+    },
+    {
+      "qubits": 26,
+      "expected_circuit_executions": 163,
+      "estimated_seconds": 22700.475744114476,
+      "estimated_hours": 6.305687706698466,
+      "estimated_days": 0.2627369877791027,
+      "anchor_sensitivity_low_hours": 6.227097509825165,
+      "anchor_sensitivity_high_hours": 6.394830309871159,
+      "simple_doubling_only_hours": 5.841465298843363,
+      "status": "extrapolated; conditional on memory feasibility"
+    },
+    {
+      "qubits": 27,
+      "expected_circuit_executions": 169,
+      "estimated_seconds": 47072.15215650732,
+      "estimated_hours": 13.075597821252034,
+      "estimated_days": 0.5448165758855014,
+      "anchor_sensitivity_low_hours": 12.912631646140525,
+      "anchor_sensitivity_high_hours": 13.260445673229766,
+      "simple_doubling_only_hours": 11.682930597686726,
+      "status": "extrapolated; conditional on memory feasibility"
+    },
+    {
+      "qubits": 28,
+      "expected_circuit_executions": 175,
+      "estimated_seconds": 97486.70564957136,
+      "estimated_hours": 27.079640458214268,
+      "estimated_days": 1.1283183524255944,
+      "anchor_sensitivity_low_hours": 26.74213654526144,
+      "anchor_sensitivity_high_hours": 27.462461453434422,
+      "simple_doubling_only_hours": 23.36586119537345,
+      "status": "extrapolated; conditional on memory feasibility"
+    },
+    {
+      "qubits": 29,
+      "expected_circuit_executions": 181,
+      "estimated_seconds": 201658.2139722562,
+      "estimated_hours": 56.016170547848944,
+      "estimated_days": 2.3340071061603727,
+      "anchor_sensitivity_low_hours": 55.31801959648368,
+      "anchor_sensitivity_high_hours": 56.80806312081864,
+      "simple_doubling_only_hours": 46.7317223907469,
+      "status": "extrapolated; conditional on memory feasibility"
+    },
+    {
+      "qubits": 30,
+      "expected_circuit_executions": 187,
+      "estimated_seconds": 416686.03329073935,
+      "estimated_hours": 115.7461203585387,
+      "estimated_days": 4.822755014939113,
+      "anchor_sensitivity_low_hours": 114.30353220488892,
+      "anchor_sensitivity_high_hours": 117.38240666953685,
+      "simple_doubling_only_hours": 93.4634447814938,
+      "status": "extrapolated; conditional on memory feasibility"
+    }
+  ],
+  "parameter_shift_vs_adjoint_at28_estimated_ratio": 39.298754588793685,
+  "adjoint28_measured_seconds": 2480.656363531947,
+  "parameter_shift_vs_backprop_at23_measured_ratio": 38.26925784026649,
+  "allocation_seconds": {
+    "smoke2178832": 523,
+    "backprop2178865": 363,
+    "adjoint2178866": 6129,
+    "parameter_shift2178867": 17766
+  },
+  "total_allocated_node_hours": 6.883611111111111,
+  "limitations": [
+    "A complete scalar output plus96-component gradient, not one optimization epoch or training run.",
+    "One pinned compute core on an exclusive ARM node, not optimized use of all48cores.",
+    "Conditional on enough memory. Neither29nor30qubit parameter-shift was measured or shown to fit.",
+    "Cancelled25qubit partial execution is not a memory failure and is excluded from the fit.",
+    "Anchor sensitivity is model sensitivity, not a confidence interval; extrapolation uncertainty near memory limits can be much larger.",
+    "Assumes stable time per amplitude per circuit execution; allocation, cache and memory pressure may change it."
+  ],
+  "source_sha256": "287fa40c578040bcf0a209d07850b4e16210667b1e15c65f0041aa4fcb750a29",
+  "protocol_sha256": "c9897ff2c5e561d0334d032587dc34f78741beabaf3dd9dec978b80c102a3a0d"
+}
